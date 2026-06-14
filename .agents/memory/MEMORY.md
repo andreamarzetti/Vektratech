@@ -1,0 +1,2 @@
+- [Wouter v3 routing quirks](wouter-routing.md) — `/dashboard/*` no matchea exacto; usar dos rutas separadas + no anidar Link con a.
+- [VektraHub no-API-key chat](vektrahub-chat.md) — Chat IA es rule-based (sin OpenAI); migración a GPT es directa cuando el user tenga clave.
