@@ -8,6 +8,8 @@ import Home from "./pages/Home";
 import Login from "./pages/Login";
 import Register from "./pages/Register";
 import CatalogDemo from "./pages/CatalogDemo";
+import DemoStore from "./pages/DemoStore";
+import AdminPanel from "./pages/AdminPanel";
 
 // Dashboard Pages
 import DashboardLayout from "./pages/Dashboard/Layout";
@@ -52,7 +54,9 @@ function Router() {
       <Route path="/" component={Home} />
       <Route path="/login" component={Login} />
       <Route path="/register" component={Register} />
+      <Route path="/catalog-demo/:id" component={DemoStore} />
       <Route path="/catalog-demo" component={CatalogDemo} />
+      <Route path="/admin" component={AdminPanel} />
       <Route path="/dashboard/:rest*" component={DashboardRoutes} />
       <Route path="/dashboard" component={DashboardRoutes} />
       <Route component={NotFound} />

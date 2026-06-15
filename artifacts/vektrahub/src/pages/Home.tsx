@@ -471,7 +471,7 @@ export default function Home() {
                       <span className="flex items-center gap-1"><Package className="w-3 h-3" /> {demo.products} productos</span>
                       <span className="flex items-center gap-1"><ShoppingBag className="w-3 h-3" /> {demo.orders} pedidos</span>
                     </div>
-                    <Link href="/catalog-demo">
+                    <Link href={`/catalog-demo/${demo.id}`}>
                       <Button variant="outline" size="sm" className="w-full gap-1.5 group-hover:border-primary/40 transition-colors">
                         <Eye className="w-3.5 h-3.5" /> Ver demo
                       </Button>

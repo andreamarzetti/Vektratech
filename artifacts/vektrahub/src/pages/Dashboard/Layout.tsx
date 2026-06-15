@@ -81,8 +81,72 @@ function Sidebar({ onClose }: { onClose?: () => void }) {
   );
 }
 
+function SuspendedScreen() {
+  return (
+    <div className="min-h-screen bg-background flex items-center justify-center px-4">
+      <div className="max-w-md w-full text-center space-y-6">
+        <div className="w-20 h-20 rounded-full bg-destructive/10 border border-destructive/30 flex items-center justify-center mx-auto">
+          <X className="w-10 h-10 text-destructive" />
+        </div>
+        <div>
+          <h1 className="text-2xl font-bold mb-2">Cuenta suspendida</h1>
+          <p className="text-muted-foreground text-sm leading-relaxed">
+            Tu suscripción fue suspendida por falta de pago. Todos tus datos están guardados de forma segura.
+            Reactivá tu cuenta para volver a usar la plataforma.
+          </p>
+        </div>
+        <div className="rounded-xl border border-border bg-card p-5 text-left space-y-3 text-sm">
+          <div className="flex items-center gap-2 text-green-400">
+            <div className="w-4 h-4 rounded-full bg-green-400/10 border border-green-400/30 flex items-center justify-center">
+              <span className="text-xs">✓</span>
+            </div>
+            Tus productos están guardados
+          </div>
+          <div className="flex items-center gap-2 text-green-400">
+            <div className="w-4 h-4 rounded-full bg-green-400/10 border border-green-400/30 flex items-center justify-center">
+              <span className="text-xs">✓</span>
+            </div>
+            Tus clientes están guardados
+          </div>
+          <div className="flex items-center gap-2 text-green-400">
+            <div className="w-4 h-4 rounded-full bg-green-400/10 border border-green-400/30 flex items-center justify-center">
+              <span className="text-xs">✓</span>
+            </div>
+            Tu historial de pedidos está guardado
+          </div>
+        </div>
+        <div className="space-y-2">
+          <a
+            href="https://wa.me/5491112345678?text=Hola!%20Quiero%20reactivar%20mi%20cuenta%20VektraHub."
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <Button className="w-full vt-gradient-bg border-0 vt-glow gap-2">
+              <Zap className="w-4 h-4" /> Reactivar mi cuenta
+            </Button>
+          </a>
+          <Link href="/">
+            <Button variant="outline" className="w-full gap-2">
+              <LogOut className="w-4 h-4" /> Volver al inicio
+            </Button>
+          </Link>
+        </div>
+        <p className="text-xs text-muted-foreground">
+          ¿Preguntas? Escribinos a{" "}
+          <a href="mailto:contacto@vektra-tech.com" className="text-primary hover:underline">
+            contacto@vektra-tech.com
+          </a>
+        </p>
+      </div>
+    </div>
+  );
+}
+
 export default function DashboardLayout({ children }: { children: React.ReactNode }) {
   const [mobileOpen, setMobileOpen] = useState(false);
+  const isSuspended = localStorage.getItem("vt_demo_suspended") === "1";
+
+  if (isSuspended) return <SuspendedScreen />;
 
   return (
     <div className="min-h-screen bg-background flex">
