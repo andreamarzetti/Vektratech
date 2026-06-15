@@ -67,113 +67,75 @@
   --radius-xl: calc(var(--radius) + 4px);
 }
 
+/* Vektra Tech dark theme — default */
 :root {
-  --button-outline: rgba(0,0,0, .10);
-  --badge-outline: rgba(0,0,0, .05);
-  --opaque-button-border-intensity: -8;
-  --elevate-1: rgba(0,0,0, .03);
-  --elevate-2: rgba(0,0,0, .08);
+  --button-outline: rgba(255,255,255, .12);
+  --badge-outline: rgba(255,255,255, .06);
+  --opaque-button-border-intensity: 9;
+  --elevate-1: rgba(255,255,255, .04);
+  --elevate-2: rgba(255,255,255, .08);
 
-  --background: 0 0% 98%;
-  --foreground: 0 0% 9%;
-  --border: 0 0% 90%;
-  --card: 0 0% 100%;
-  --card-foreground: 0 0% 9%;
-  --card-border: 0 0% 90%;
-  
-  --sidebar: 0 0% 98%;
-  --sidebar-foreground: 0 0% 9%;
-  --sidebar-border: 0 0% 90%;
-  --sidebar-primary: 221 100% 50%;
+  /* #0F172A */
+  --background: 222 47% 11%;
+  /* #F8FAFC */
+  --foreground: 210 40% 98%;
+  /* #1E3A5F */
+  --border: 215 28% 22%;
+
+  /* #1E293B */
+  --card: 215 32% 18%;
+  --card-foreground: 210 40% 98%;
+  --card-border: 215 28% 24%;
+
+  --sidebar: 222 47% 9%;
+  --sidebar-foreground: 210 40% 98%;
+  --sidebar-border: 215 28% 18%;
+  --sidebar-primary: 221 83% 53%;
   --sidebar-primary-foreground: 0 0% 100%;
-  --sidebar-accent: 0 0% 95%;
-  --sidebar-accent-foreground: 0 0% 9%;
-  --sidebar-ring: 221 100% 50%;
+  --sidebar-accent: 215 32% 22%;
+  --sidebar-accent-foreground: 210 40% 98%;
+  --sidebar-ring: 221 83% 53%;
 
-  --popover: 0 0% 100%;
-  --popover-foreground: 0 0% 9%;
-  --popover-border: 0 0% 90%;
+  --popover: 215 32% 16%;
+  --popover-foreground: 210 40% 98%;
+  --popover-border: 215 28% 22%;
 
-  --primary: 221 100% 50%;
+  /* #2563EB */
+  --primary: 221 83% 53%;
   --primary-foreground: 0 0% 100%;
 
-  --secondary: 0 0% 90%;
-  --secondary-foreground: 0 0% 9%;
+  --secondary: 215 28% 22%;
+  --secondary-foreground: 210 40% 98%;
 
-  --muted: 0 0% 95%;
-  --muted-foreground: 0 0% 40%;
+  --muted: 215 30% 15%;
+  --muted-foreground: 215 20% 55%;
 
-  --accent: 0 0% 90%;
-  --accent-foreground: 0 0% 9%;
+  --accent: 215 28% 22%;
+  --accent-foreground: 210 40% 98%;
 
-  --destructive: 0 84% 60%;
+  --destructive: 0 72% 51%;
   --destructive-foreground: 0 0% 100%;
 
-  --input: 0 0% 85%;
-  --ring: 221 100% 50%;
-  
-  --chart-1: 221 100% 50%;
-  --chart-2: 200 100% 40%;
-  --chart-3: 180 100% 30%;
-  --chart-4: 160 100% 25%;
-  --chart-5: 140 100% 20%;
+  --input: 215 28% 22%;
+  --ring: 221 83% 53%;
+
+  /* #38BDF8 */
+  --chart-1: 221 83% 53%;
+  --chart-2: 199 92% 60%;
+  --chart-3: 142 71% 45%;
+  --chart-4: 38 92% 50%;
+  --chart-5: 270 83% 60%;
 
   --app-font-sans: 'Geist', sans-serif;
   --app-font-serif: Georgia, serif;
   --app-font-mono: Menlo, monospace;
-  
-  --radius: 0.25rem;
-  
-  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
-  --shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
-  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
-  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
-}
 
-.dark {
-  --button-outline: rgba(255,255,255, .10);
-  --badge-outline: rgba(255,255,255, .05);
-  --opaque-button-border-intensity: 9;
-  --elevate-1: rgba(255,255,255, .04);
-  --elevate-2: rgba(255,255,255, .09);
+  --radius: 0.5rem;
 
-  --background: 0 0% 5%;
-  --foreground: 0 0% 98%;
-  --border: 0 0% 15%;
-  --card: 0 0% 7%;
-  --card-foreground: 0 0% 98%;
-  --card-border: 0 0% 15%;
-  
-  --sidebar: 0 0% 7%;
-  --sidebar-foreground: 0 0% 98%;
-  --sidebar-border: 0 0% 15%;
-  --sidebar-primary: 221 100% 50%;
-  --sidebar-primary-foreground: 0 0% 100%;
-  --sidebar-accent: 0 0% 15%;
-  --sidebar-accent-foreground: 0 0% 98%;
-  --sidebar-ring: 221 100% 50%;
-
-  --popover: 0 0% 7%;
-  --popover-foreground: 0 0% 98%;
-  --popover-border: 0 0% 15%;
-
-  --primary: 221 100% 50%;
-  --primary-foreground: 0 0% 100%;
-
-  --secondary: 0 0% 15%;
-  --secondary-foreground: 0 0% 98%;
-
-  --muted: 0 0% 12%;
-  --muted-foreground: 0 0% 60%;
-
-  --accent: 0 0% 15%;
-  --accent-foreground: 0 0% 98%;
-
-  --destructive: 0 62% 30%;
-  --destructive-foreground: 0 0% 98%;
-
-  --input: 0 0% 20%;
-  --ring: 221 100% 50%;
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.3);
+  --shadow: 0 1px 3px 0 rgb(0 0 0 / 0.4), 0 1px 2px -1px rgb(0 0 0 / 0.4);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.4), 0 2px 4px -2px rgb(0 0 0 / 0.4);
+  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.5), 0 4px 6px -4px rgb(0 0 0 / 0.5);
 }
 
 @layer base {
@@ -183,4 +145,34 @@
   body {
     @apply font-sans antialiased bg-background text-foreground;
   }
+}
+
+/* Vektra Tech custom utilities */
+.vt-gradient-text {
+  background: linear-gradient(135deg, #2563EB, #38BDF8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.vt-gradient-bg {
+  background: linear-gradient(135deg, #2563EB 0%, #38BDF8 100%);
+}
+
+.vt-glow {
+  box-shadow: 0 0 30px rgba(37, 99, 235, 0.25), 0 0 60px rgba(37, 99, 235, 0.1);
+}
+
+.vt-glow-cyan {
+  box-shadow: 0 0 20px rgba(56, 189, 248, 0.2);
+}
+
+.vt-card-hover {
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.vt-card-hover:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 32px rgba(37, 99, 235, 0.2);
+  border-color: hsl(221 83% 53% / 0.4);
 }

@@ -1,0 +1,165 @@
+Mejoras para VektraHub (Vektra Tech)
+
+Quiero transformar esta aplicación en un SaaS profesional listo para vender a negocios reales.
+
+Objetivo
+
+La aplicación debe verse como un producto premium de Vektra Tech y no como una simple demo.
+
+Branding
+
+Cambiar la identidad visual para usar los colores de Vektra Tech:
+
+Fondo principal: #0F172A
+Tarjetas: #1E293B
+Azul principal: #2563EB
+Celeste secundario: #38BDF8
+Verde para acciones exitosas: #22C55E
+
+Reducir el exceso de blanco y dar una apariencia más tecnológica y moderna.
+
+Hero principal
+
+Cambiar el mensaje principal por:
+
+Título
+
+Vendé más y organizá tu negocio con una tienda online impulsada por IA.
+
+Subtítulo
+
+Recibí pedidos, automatizá consultas, gestioná clientes y cobrá online desde una única plataforma.
+
+Botones
+Solicitar Demo Gratuita
+Hablar por WhatsApp
+Nueva sección: Problemas que resolvemos
+
+Crear tarjetas visuales con iconos:
+
+Pedidos perdidos en WhatsApp
+Catálogos desactualizados
+Respuestas lentas a clientes
+Falta de seguimiento de clientes
+Dificultad para cobrar
+Pérdida de ventas
+Nueva sección: Funciones principales
+
+Mostrar claramente:
+
+Catálogo digital
+Productos organizados
+Fotos
+Categorías
+Búsqueda rápida
+Gestión de clientes
+Historial de compras
+Datos de contacto
+Seguimiento comercial
+Pedidos
+Gestión de pedidos
+Estados de entrega
+Control de ventas
+IA integrada
+Responde preguntas frecuentes
+Recomienda productos
+Ayuda a cerrar ventas
+Disponible 24/7
+Medios de pago
+
+Agregar una sección visual mostrando:
+
+Mercado Pago
+Transferencia bancaria
+Efectivo
+Pago al retirar
+
+Agregar una leyenda:
+
+"Próximamente: Stripe, MODO y más integraciones."
+
+Planes y suscripción
+
+Crear una sección de planes profesional.
+
+Plan Starter
+Catálogo digital
+Gestión básica de pedidos
+WhatsApp integrado
+Soporte básico
+
+Precio:
+
+$25.000 por mes
+
+Plan Pro
+Todo lo anterior
+IA integrada
+Gestión avanzada de clientes
+Estadísticas
+Soporte prioritario
+
+Precio:
+
+$49.950 por mes
+
+Aclaración importante
+
+Agregar un bloque visible que diga:
+
+"La plataforma funciona mediante suscripción mensual.
+
+Si el servicio se suspende por falta de pago, la cuenta y la información permanecen almacenadas para su posterior reactivación."
+
+Casos de uso
+
+Crear una sección:
+
+Ideal para:
+
+Restaurantes
+Kioscos
+Tiendas de ropa
+Ferreterías
+Dietéticas
+Distribuidoras
+Emprendedores
+Confianza
+
+Agregar sección:
+
+¿Por qué elegir Vektra Tech?
+
+Implementación rápida
+Soporte personalizado
+Actualizaciones constantes
+Integración con WhatsApp
+Escalable
+Tecnología moderna
+Footer
+
+Agregar:
+
+Vektra Tech
+
+Sitio web:
+https://vektra-tech.com
+
+Instagram:
+@vektra_tech
+
+Correo:
+contacto@vektra-tech.com
+
+Diseño
+
+Agregar:
+
+Animaciones suaves
+Gradientes modernos
+Tarjetas con hover
+Sombras modernas
+Diseño premium estilo SaaS
+Compatible con móviles
+
+Quiero que se vea al nivel de Shopify, Tiendanube o Pedix.
