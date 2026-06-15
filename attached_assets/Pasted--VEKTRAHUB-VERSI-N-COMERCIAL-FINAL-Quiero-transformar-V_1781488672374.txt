@@ -1,0 +1,394 @@
+# VEKTRAHUB - VERSIÓN COMERCIAL FINAL
+
+Quiero transformar VektraHub en un SaaS profesional listo para vender a negocios reales.
+
+La aplicación debe verse al nivel de Pedix, Pedilo al Toque, Shopify o Tiendanube.
+
+No quiero una demo simple. Quiero una plataforma que transmita confianza, profesionalismo y valor comercial.
+
+---
+
+# REBRANDING COMPLETO
+
+Cambiar toda la marca a:
+
+VektraHub
+
+Desarrollado por:
+
+Vektra Tech
+
+Sitio web:
+
+https://vektra-tech.com
+
+Instagram:
+
+@vektra_tech
+
+Email:
+
+[contacto@vektra-tech.com](mailto:contacto@vektra-tech.com)
+
+Eliminar cualquier referencia a demo, prototipo o prueba.
+
+---
+
+# DISEÑO PREMIUM
+
+Rediseñar toda la interfaz con apariencia moderna SaaS.
+
+Usar:
+
+Fondo principal:
+#0F172A
+
+Tarjetas:
+#1E293B
+
+Azul principal:
+#2563EB
+
+Celeste:
+#38BDF8
+
+Verde:
+#22C55E
+
+Agregar:
+
+* Gradientes modernos
+* Animaciones suaves
+* Hover effects
+* Tarjetas premium
+* Apariencia tecnológica
+* Diseño responsive
+* Excelente experiencia móvil
+
+Inspiración visual:
+
+* Shopify
+* Stripe
+* Linear
+* Notion
+* Pedix
+
+---
+
+# LANDING PAGE
+
+Título principal:
+
+Vendé más y automatizá tu negocio con IA.
+
+Subtítulo:
+
+Creá tu tienda online, gestioná pedidos, clientes y cobros desde una sola plataforma.
+
+Botones principales:
+
+* Solicitar Demo Gratuita
+* Hablar por WhatsApp
+* Ver Ejemplos Reales
+
+---
+
+# PROBLEMAS QUE RESOLVEMOS
+
+Crear una sección visual con iconos:
+
+* Pedidos perdidos en WhatsApp
+* Catálogos desactualizados
+* Clientes sin seguimiento
+* Respuestas lentas
+* Falta de control de ventas
+* Dificultad para cobrar
+* Pérdida de clientes
+* Procesos manuales
+
+---
+
+# DEMOS INTERACTIVAS
+
+Crear una sección llamada:
+
+VER DEMOS REALES
+
+Permitir navegar ejemplos completos antes de contratar.
+
+Demo 1:
+
+Restaurante
+Sabores del Barrio
+
+Demo 2:
+
+Tienda de Ropa
+Urban Style
+
+Demo 3:
+
+Dietética
+Vida Natural
+
+Demo 4:
+
+Ferretería
+FerreMax
+
+Demo 5:
+
+Kiosco
+Kiosco Express
+
+Cada demo debe incluir:
+
+* Catálogo
+* Productos
+* Categorías
+* Carrito
+* Checkout
+* Pedidos
+
+Al final de cada demo mostrar:
+
+¿Te gustaría tener una tienda como esta?
+
+Botones:
+
+* Solicitar Demo
+* Hablar por WhatsApp
+* Contratar Ahora
+
+---
+
+# GENERADOR DE PREVISUALIZACIÓN
+
+Crear una herramienta:
+
+"Así podría verse tu negocio"
+
+Formulario:
+
+* Nombre del negocio
+* Rubro
+* Logo opcional
+
+Botón:
+
+Generar Vista Previa
+
+Generar una tienda demo personalizada para ayudar a vender.
+
+No necesita guardar datos.
+
+---
+
+# MÓDULO CATÁLOGO
+
+Permitir:
+
+* Crear productos
+* Editar productos
+* Eliminar productos
+* Categorías
+* Imágenes
+* Buscador
+* Destacados
+* Promociones
+
+---
+
+# MÓDULO PEDIDOS
+
+Estados:
+
+* Pendiente
+* Confirmado
+* En preparación
+* Enviado
+* Entregado
+* Cancelado
+
+Mostrar contadores.
+
+---
+
+# MÓDULO CLIENTES
+
+CRM básico.
+
+Cada cliente debe tener:
+
+* Nombre
+* Teléfono
+* Email
+* Historial de pedidos
+* Última compra
+* Observaciones
+
+---
+
+# MÓDULO COBROS
+
+Agregar visualmente:
+
+* Mercado Pago
+* Transferencia bancaria
+* Efectivo
+* Pago al retirar
+
+Preparar estructura para futuras integraciones.
+
+---
+
+# IA VEKTRA
+
+Crear sección:
+
+Asistente IA Vektra
+
+Capacidades:
+
+* Responder preguntas frecuentes
+* Recomendar productos
+* Generar descripciones
+* Ayudar a cargar productos
+* Sugerir promociones
+* Disponible 24/7
+
+Mostrarlo como función premium.
+
+---
+
+# DASHBOARD
+
+Mostrar métricas reales:
+
+* Ventas del mes
+* Pedidos
+* Clientes activos
+* Ticket promedio
+* Productos más vendidos
+
+Agregar gráficos modernos.
+
+---
+
+# PLANES
+
+Crear una sección profesional.
+
+PLAN STARTER
+
+Incluye:
+
+* Catálogo digital
+* Gestión de pedidos
+* WhatsApp integrado
+* Soporte básico
+
+Precio:
+
+$25.000 por mes
+
+PLAN PRO
+
+Incluye:
+
+* Todo lo anterior
+* IA integrada
+* CRM
+* Estadísticas avanzadas
+* Soporte prioritario
+
+Precio:
+
+$49.950 por mes
+
+Destacar visualmente el plan Pro.
+
+---
+
+# ACLARACIÓN IMPORTANTE
+
+Mostrar claramente:
+
+La plataforma funciona mediante suscripción mensual.
+
+Si el servicio se suspende por falta de pago, la cuenta y los datos permanecen almacenados para una futura reactivación.
+
+---
+
+# CASOS DE USO
+
+Ideal para:
+
+* Restaurantes
+* Kioscos
+* Tiendas de ropa
+* Ferreterías
+* Dietéticas
+* Distribuidoras
+* Emprendedores
+* Comercios locales
+
+---
+
+# PREGUNTAS FRECUENTES
+
+Agregar FAQ:
+
+¿Tengo que pagar todos los meses?
+
+¿Qué pasa si dejo de pagar?
+
+¿Puedo usar Mercado Pago?
+
+¿Puedo usar WhatsApp?
+
+¿Puedo administrar mis productos?
+
+¿Mis datos quedan guardados?
+
+¿Puedo cambiar de plan?
+
+¿Hay permanencia mínima?
+
+---
+
+# FOOTER
+
+Vektra Tech
+
+https://vektra-tech.com
+
+@vektra_tech
+
+[contacto@vektra-tech.com](mailto:contacto@vektra-tech.com)
+
+---
+
+# PREPARACIÓN PARA PRODUCCIÓN
+
+Preparar el proyecto para:
+
+* Dominio propio
+* Netlify
+* Vercel
+* Autenticación de usuarios
+* Suscripciones futuras
+* Mercado Pago
+* Escalabilidad
+
+---
+
+# OBJETIVO FINAL
+
+La plataforma debe verse como un producto terminado listo para vender.
+
+Debe generar confianza inmediata.
+
+Debe parecer una solución SaaS profesional y moderna para negocios reales.
+
+La experiencia debe ser superior a una demo y transmitir que VektraHub es un software comercial listo para usar.

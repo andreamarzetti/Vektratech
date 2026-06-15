@@ -13,6 +13,8 @@ import CatalogDemo from "./pages/CatalogDemo";
 import DashboardLayout from "./pages/Dashboard/Layout";
 import DashboardOverview from "./pages/Dashboard/Overview";
 import DashboardProducts from "./pages/Dashboard/Products";
+import DashboardOrders from "./pages/Dashboard/Orders";
+import DashboardClients from "./pages/Dashboard/Clients";
 import DashboardCatalog from "./pages/Dashboard/CatalogPreview";
 import DashboardStats from "./pages/Dashboard/Stats";
 import DashboardSettings from "./pages/Dashboard/Settings";
@@ -32,6 +34,8 @@ function DashboardRoutes() {
       <Switch>
         <Route path="/dashboard" component={DashboardOverview} />
         <Route path="/dashboard/products" component={DashboardProducts} />
+        <Route path="/dashboard/orders" component={DashboardOrders} />
+        <Route path="/dashboard/clients" component={DashboardClients} />
         <Route path="/dashboard/catalog" component={DashboardCatalog} />
         <Route path="/dashboard/stats" component={DashboardStats} />
         <Route path="/dashboard/settings" component={DashboardSettings} />

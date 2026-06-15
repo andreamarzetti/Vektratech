@@ -11,6 +11,8 @@ import {
   X,
   Zap,
   LogOut,
+  ShoppingBag,
+  Users,
 } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
@@ -18,6 +20,8 @@ import { Button } from "@/components/ui/button";
 const navItems = [
   { href: "/dashboard", label: "Inicio", icon: LayoutDashboard },
   { href: "/dashboard/products", label: "Productos", icon: Package },
+  { href: "/dashboard/orders", label: "Pedidos", icon: ShoppingBag },
+  { href: "/dashboard/clients", label: "Clientes", icon: Users },
   { href: "/dashboard/catalog", label: "Mi Catálogo", icon: Eye },
   { href: "/dashboard/stats", label: "Estadísticas", icon: BarChart3 },
   { href: "/dashboard/plans", label: "Planes", icon: CreditCard },
